@@ -1,0 +1,1 @@
+# Blog homepage (if using static front page)
